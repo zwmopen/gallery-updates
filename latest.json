@@ -1,27 +1,27 @@
 {
-  "sha256": "a1358185dcad0bfedba86138e98abf7f876a942113a96cee1376d646a3cfa0f5",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.131/album-Android-v0.8.131.apk",
+  "sha256": "84352cefcb0fe7ab49894eb27909038968e3b9a288b60ec5fdaf27fc9d7b28f2",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.139/album-Android-v0.8.139.apk",
   "ios": {
-    "version_name": "0.8.127",
-    "build": 238,
-    "sha256": "541792c006bd6e8c3c959a267473cbcea7df8bf55ca3fa87e6c932cf965c7013",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.131/album-iOS-v0.8.127-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.8.127-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.131"
+    "version_name": "0.8.139",
+    "build": 250,
+    "sha256": "296b090c4c5a99388b68290d0a30abdde910e75e3a63ccbe70f7797bb78660e1",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.139/album-iOS-v0.8.139-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.8.139-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.139"
   },
-  "version_code": 242,
-  "tag_name": "v0.8.131",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.131",
-  "version_name": "0.8.131",
-  "versionCode": 242,
-  "versionName": "0.8.131",
-  "notes": "· 删除作品时，电脑端会先看你有没有用过它：用过的进「_已发送」，从没用过的才进「垃圾样本库」\n· 删除确认框和删除后的提示都说清了这件事，不再让你以为东西被扔了\n· 自动删除（到期下架）也只搬用过的作品，没用过的不会被顺手清走",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.131/album-Android-v0.8.131.apk",
+  "version_code": 250,
+  "tag_name": "v0.8.139",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.139",
+  "version_name": "0.8.139",
+  "versionCode": 250,
+  "versionName": "0.8.139",
+  "notes": "跨网络作品传输、Cloudflare R2 复用与原画质无损实况升级（服务端 1.2.8 / Android 0.8.139(250) / iOS 0.8.139(250) / 独立实况工坊 1.1.0(4)）\n· 手机与电脑看得到的变化\n· 跨网传输策略、R2 复用与受控远程在线相册\n· Windows 中控与 Android / iOS 设置页新增 5 种传输策略（自动选择…\n· 双端统一无损静态封面实况核心 + 3 档动态画质\n· 抽取统一共享实况核心模块 tools/live-photo-core/，同时服务于「团队工…",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.139/album-Android-v0.8.139.apk",
   "windows": {
-    "version": "4.3.34",
-    "sha256": "16f09ae5e68b44b0491256e19526c3a184098012701f327554ad0510439f19ab",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.131/DeviceShareHub-Windows-V4.3.34.exe",
-    "file_name": "DeviceShareHub-Windows-V4.3.34.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.131"
+    "version": "4.3.35",
+    "sha256": "71d9627c53a2afa46b5a19dae3c192444a25014c873a3b2009742d3b72d2fa38",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.139/DeviceShareHub-Windows-V4.3.35.exe",
+    "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.139"
   }
 }
