@@ -23,6 +23,15 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "0.8.155",
+          "buildVersion": "266",
+          "date": "2026-11-28T12:16:04Z",
+          "localizedDescription": "云端更新：0.8.155（build 266）。",
+          "downloadURL": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/album-iOS-v0.8.155-altstore.ipa",
+          "size": 23089603,
+          "sha256": "04ed99aa4972a07379855f47a8caeec779b4ab2d56b837d8f3e6ffd38bf83951"
+        },
+        {
           "version": "0.8.139",
           "buildVersion": "250",
           "date": "2026-11-27T08:53:42Z",

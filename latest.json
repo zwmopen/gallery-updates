@@ -1,27 +1,28 @@
 {
-  "sha256": "84352cefcb0fe7ab49894eb27909038968e3b9a288b60ec5fdaf27fc9d7b28f2",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.139/album-Android-v0.8.139.apk",
+  "sha256": "ea78495e8856db71be35908a194acc5ae91cbc4f501eac165569268071105fd2",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/album-Android-v0.8.155.apk",
   "ios": {
-    "version_name": "0.8.139",
-    "build": 250,
-    "sha256": "296b090c4c5a99388b68290d0a30abdde910e75e3a63ccbe70f7797bb78660e1",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.139/album-iOS-v0.8.139-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.8.139-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.139"
+    "version_name": "0.8.155",
+    "build": 266,
+    "sha256": "04ed99aa4972a07379855f47a8caeec779b4ab2d56b837d8f3e6ffd38bf83951",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/album-iOS-v0.8.155-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.8.155-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.155"
   },
-  "version_code": 250,
-  "tag_name": "v0.8.139",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.139",
-  "version_name": "0.8.139",
-  "versionCode": 250,
-  "versionName": "0.8.139",
-  "notes": "跨网络作品传输、Cloudflare R2 复用与原画质无损实况升级（服务端 1.2.8 / Android 0.8.139(250) / iOS 0.8.139(250) / 独立实况工坊 1.1.0(4)）\n· 手机与电脑看得到的变化\n· 跨网传输策略、R2 复用与受控远程在线相册\n· Windows 中控与 Android / iOS 设置页新增 5 种传输策略（自动选择…\n· 双端统一无损静态封面实况核心 + 3 档动态画质\n· 抽取统一共享实况核心模块 tools/live-photo-core/，同时服务于「团队工…",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.139/album-Android-v0.8.139.apk",
+  "version_code": 266,
+  "tag_name": "v0.8.155",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.155",
+  "version_name": "0.8.155",
+  "versionCode": 266,
+  "versionName": "0.8.155",
+  "notes": "已授权手机在同一 Wi-Fi 优先连接电脑。切换网络后自动重新检查，局域网不可用时再尝试远程。\n已配对手机沿用权限，新手机可申请，电脑审批后在原入口重新检查。\n远程大图对比同时准备原素材与成品；查看高清图时优先尝试直连，继续保留云端回退。",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/album-Android-v0.8.155.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "71d9627c53a2afa46b5a19dae3c192444a25014c873a3b2009742d3b72d2fa38",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.139/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "34e38d9b93144f8d465c3d85d65db9d2a1c9684774602f23047cfb8fc16fa01e",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.139"
-  }
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.155"
+  },
+  "source_commit": "cfad88f2bd013b396c58dd48356fc4c9565b730a"
 }
