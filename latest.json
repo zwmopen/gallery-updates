@@ -1,28 +1,28 @@
 {
-  "sha256": "ea78495e8856db71be35908a194acc5ae91cbc4f501eac165569268071105fd2",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/album-Android-v0.8.155.apk",
+  "sha256": "ec3af7b10e7322199c55f6fde0a7feebf06404e1c053d4654cbe24bd2198be6d",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/album-Android-v0.9.3.apk",
   "ios": {
-    "version_name": "0.8.155",
-    "build": 266,
-    "sha256": "04ed99aa4972a07379855f47a8caeec779b4ab2d56b837d8f3e6ffd38bf83951",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/album-iOS-v0.8.155-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.8.155-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.155"
+    "version_name": "0.9.3",
+    "build": 270,
+    "sha256": "bd264dc7010c5d75e8442b13f55dfc400b43faf9eda91309bfec0925ba27cfa4",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/album-iOS-v0.9.3-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.3-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.3"
   },
-  "version_code": 266,
-  "tag_name": "v0.8.155",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.155",
-  "version_name": "0.8.155",
-  "versionCode": 266,
-  "versionName": "0.8.155",
-  "notes": "已授权手机在同一 Wi-Fi 优先连接电脑。切换网络后自动重新检查，局域网不可用时再尝试远程。\n已配对手机沿用权限，新手机可申请，电脑审批后在原入口重新检查。\n远程大图对比同时准备原素材与成品；查看高清图时优先尝试直连，继续保留云端回退。",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/album-Android-v0.8.155.apk",
+  "version_code": 270,
+  "tag_name": "v0.9.3",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.3",
+  "version_name": "0.9.3",
+  "versionCode": 270,
+  "versionName": "0.9.3",
+  "notes": "LIVE 快捷设置与处理引擎偏好（源码候选）\n· 两个 App 的主要效果选择入口改为共享轻量原生菜单；团队相册第三位几乎静止保持原顺序，关…\n· 设置增加三种引擎偏好（智谱优先、仅本地、Google Flow）；默认未来 AI 策略为智…\n· 不强制手机识别拼图，人工选择几乎静止。延续高清原图、已有实况直通与现有封装。",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/album-Android-v0.9.3.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "34e38d9b93144f8d465c3d85d65db9d2a1c9684774602f23047cfb8fc16fa01e",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.8.155/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "0126bb2bad2b4ea5bd1017dc31430b60f4b08303ff05cba92ead5744dfbcd167",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.8.155"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.3"
   },
   "source_commit": "cfad88f2bd013b396c58dd48356fc4c9565b730a"
 }
