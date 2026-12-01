@@ -1,4 +1,48 @@
-# 文件收发中控 · 安装包与公开更新通道
+# 团队工作相册 · 下载与更新
+
+跨设备浏览电脑作品库、收发文件、查看原图及文案。Windows、Android、iOS 共享同一个项目架构，可独立使用，不要求安装原作者的团建工作台。
+
+> 本仓库只负责安装包与更新分发，不是开发源码的真源。产品介绍、使用、架构、AI 维护统一进入 [团队工作相册主项目](https://github.com/zwmopen/team-video-workflow/tree/main/tools/device-share-hub)。
+
+## 正式下载
+
+**[查看最新正式 Release](https://github.com/zwmopen/gallery-updates/releases/latest)**
+
+| 平台 | 安装方式 |
+| --- | --- |
+| Windows | 下载对应 Windows EXE 或 Release 提供的完整交付包；按随包说明操作。 |
+| Android | 下载 APK，允许安装并确认签名兼容；覆盖失败不要卸载旧应用。 |
+| iOS | 下载对应 IPA，通过 AltStore / Sideloadly 等适用的签名侧载方式安装；不可静默自更新。 |
+
+实际可用资产、依赖及支持范围以具体 Release 为准。候选包、源码和正式安装包不能混为一谈。
+
+## 当前版本以机器可读索引为准
+
+- [稳定版 latest.json](latest.json)：Android、iOS、Windows 的版本、下载地址、SHA-256 与源码提交。
+- [iOS 稳定版 AltStore 源](altstore.json)。
+- [测试版 latest-beta.json](latest-beta.json) / [AltStore 测试源](altstore-beta.json)：历史通道可能落后于稳定版，不能据此认为它包含最新开发成果。
+
+截至 2026-12-01 核对，稳定版清单为 Android / iOS **0.9.3（270）**，Windows **4.3.35**，对应源码 [3344441](https://github.com/zwmopen/team-video-workflow/commit/33444414566af7c5191a0fc851c24a3f3bd660dc)。后续版本以清单为准，不维护第二套手工版本表。
+
+0.9.3 包含 Android 签名轮换安全更新。保留原应用数据；不使用来源不明的旧签名包。详见 [更新日志](https://github.com/zwmopen/team-video-workflow/blob/main/tools/device-share-hub/CHANGELOG.md)。
+
+## 从哪里开始使用
+
+- [产品首页与文档导航](https://github.com/zwmopen/team-video-workflow/blob/main/tools/device-share-hub/README.md)
+- [工作相册使用与架构指南](https://github.com/zwmopen/team-video-workflow/blob/main/tools/device-share-hub/docs/工作相册-使用与架构指南.md)（其中 0.9.4 调试交付说明不等于本仓库已发布该版）
+- [局域网更新中转](https://github.com/zwmopen/team-video-workflow/blob/main/tools/device-share-hub/docs/LAN_UPDATE_RELAY.md)
+- [源码构建与恢复](https://github.com/zwmopen/team-video-workflow/blob/main/tools/device-share-hub/docs/SOURCE_BUILD_AND_RECOVERY.md)
+
+## 发布边界
+
+源码以主仓库的具体 commit 为准；安装包以 Release 和 SHA-256 为准。只有构建、签名和验收满足发布条件后才更新稳定版索引。本仓库不保存用户作品、身份凭证、私钥或个人日志。
+
+局域网更新服务、旧版兼容路径和既有更新源保持原样；本页改版不改变更新协议或任何安装包。
+
+<details>
+<summary>历史使用说明（旧版本，保留供排障参考）</summary>
+
+### 文件收发中控 · 安装包与公开更新通道
 
 > **这里是「下载安装」和「自动更新」的地方，不是开发的地方。**
 >
@@ -112,3 +156,6 @@
 | iPhone 升不了级 | iPhone 本来就不会自己升级，必须用 AltStore / Sideloadly 从电脑装 |
 | 装到一半说安装包校验失败 | 电脑缓存的安装包字节和清单里的 SHA256 对不上。看「在线相册服务」里的「更新中转」，必要时点「重启」让它重新代取一份 |
 | 还想再确认 | 电脑端点「打开诊断日志」，里面有每一步的记录 |
+
+
+</details>
