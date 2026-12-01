@@ -25,11 +25,11 @@
         {
           "version": "0.9.3",
           "buildVersion": "270",
-          "date": "2026-11-29T07:52:28Z",
+          "date": "2026-12-01T07:50:34Z",
           "localizedDescription": "云端更新：0.9.3（build 270）。",
-          "downloadURL": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/album-iOS-v0.9.3-altstore.ipa",
-          "size": 23804558,
-          "sha256": "bd264dc7010c5d75e8442b13f55dfc400b43faf9eda91309bfec0925ba27cfa4"
+          "downloadURL": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.4/album-iOS-v0.9.3-altstore.ipa",
+          "size": 26455277,
+          "sha256": "1296ba5be68bcc77f4b7decdfbf3d0d6bf210ab070fef7b3717ccda5f1668e7f"
         },
         {
           "version": "0.8.155",
