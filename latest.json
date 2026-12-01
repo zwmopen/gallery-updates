@@ -1,28 +1,28 @@
 {
-  "sha256": "ec3af7b10e7322199c55f6fde0a7feebf06404e1c053d4654cbe24bd2198be6d",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/album-Android-v0.9.3.apk",
+  "sha256": "fa2a39d45897ab64772346a04dffc5624ac4e32abbd335cb64b298bd983a029c",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.4/album-Android-v0.9.4.apk",
   "ios": {
     "version_name": "0.9.3",
     "build": 270,
-    "sha256": "bd264dc7010c5d75e8442b13f55dfc400b43faf9eda91309bfec0925ba27cfa4",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/album-iOS-v0.9.3-altstore.ipa",
+    "sha256": "1296ba5be68bcc77f4b7decdfbf3d0d6bf210ab070fef7b3717ccda5f1668e7f",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.4/album-iOS-v0.9.3-altstore.ipa",
     "ipa_file_name": "album-iOS-v0.9.3-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.3"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.4"
   },
-  "version_code": 270,
-  "tag_name": "v0.9.3",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.3",
-  "version_name": "0.9.3",
-  "versionCode": 270,
-  "versionName": "0.9.3",
-  "notes": "LIVE 快捷设置与处理引擎偏好（源码候选）\n· 两个 App 的主要效果选择入口改为共享轻量原生菜单；团队相册第三位几乎静止保持原顺序，关…\n· 设置增加三种引擎偏好（智谱优先、仅本地、Google Flow）；默认未来 AI 策略为智…\n· 不强制手机识别拼图，人工选择几乎静止。延续高清原图、已有实况直通与现有封装。",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/album-Android-v0.9.3.apk",
+  "version_code": 272,
+  "tag_name": "v0.9.4",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.4",
+  "version_name": "0.9.4",
+  "versionCode": 272,
+  "versionName": "0.9.4",
+  "notes": "· 新增连接方式设置，可清晰查看和切换局域网直连、远程直连与云端中转状态。\n· 新增云端存储与传输用量明细，云端中转默认关闭，避免超出免费额度产生额外费用。\n· 优化作品卡片底部按钮排版与页面流畅度，浏览大图与操作更顺手。\n· 提升局域网与跨网络拉取电脑相册的稳定性，减少等待和断连重试。",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.4/album-Android-v0.9.4.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "0126bb2bad2b4ea5bd1017dc31430b60f4b08303ff05cba92ead5744dfbcd167",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.3/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "44a7aa2f225b3206b2323e8a3de49eccde744b6dca8719e8002e41ef06e567a8",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.4/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.3"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.4"
   },
   "source_commit": "33444414566af7c5191a0fc851c24a3f3bd660dc"
 }
