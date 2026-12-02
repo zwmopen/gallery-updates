@@ -1,28 +1,28 @@
 {
-  "sha256": "f3ce7115cd23193e0dba5108e71a069cd72989f8fff7199834688eb85aaab711",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.5/album-Android-v0.9.5.apk",
+  "sha256": "2fc4cf0d1ab2c62081ba9020083432411df8477f02bc173c0cbca0ed7b5301e2",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.6/album-Android-v0.9.6.apk",
   "ios": {
-    "version_name": "0.9.5",
-    "build": 273,
-    "sha256": "cc6021ef39ae5554288b8894335fe5b5aec6f6fd35f4b617d59d7239dbb2ea3e",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.5/album-iOS-v0.9.5-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.9.5-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.5"
+    "version_name": "0.9.6",
+    "build": 274,
+    "sha256": "8fcc686317c58a28cc265437a96d3bed8a588589a83bae906d7cb46c2c865bb0",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.6/album-iOS-v0.9.6-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.6-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.6"
   },
-  "version_code": 273,
-  "tag_name": "v0.9.5",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.5",
-  "version_name": "0.9.5",
-  "versionCode": 273,
-  "versionName": "0.9.5",
+  "version_code": 274,
+  "tag_name": "v0.9.6",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.6",
+  "version_name": "0.9.6",
+  "versionCode": 274,
+  "versionName": "0.9.6",
   "notes": "· 新增连接方式设置，可清晰查看和切换局域网直连、远程直连与云端中转状态。\n· 新增云端存储与传输用量明细，云端中转默认关闭，避免超出免费额度产生额外费用。\n· 优化作品卡片底部按钮排版与页面流畅度，浏览大图与操作更顺手。\n· 提升局域网与跨网络拉取电脑相册的稳定性，减少等待和断连重试。",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.5/album-Android-v0.9.5.apk",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.6/album-Android-v0.9.6.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "216ac0f28e4b4bbc3d4aaf70ce4d2594f208d99c1a08939d0bdcbaee06caa8ed",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.5/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "3e514b3bac6a0c29af002a2fc01eadba50eab950781f979862517c6e55a9a3dd",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.6/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.5"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.6"
   },
-  "source_commit": "95c65511334b5eaeb600bd9b9caaa763a24e37a5"
+  "source_commit": "e62f6e012523bacd16cee435559f14b406ee0250"
 }
