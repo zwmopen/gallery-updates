@@ -25,11 +25,11 @@
         {
           "version": "0.9.12",
           "buildVersion": "280",
-          "date": "2026-12-04T13:46:38Z",
+          "date": "2026-12-04T16:19:37Z",
           "localizedDescription": "✨ 本次更新亮点：\n· 🏠 在家连 Wi-Fi 看图传图全程局域网直连，云端请求自动休眠归零，不再白耗 Cloudflare 免费额度。\n· 🚀 修复苹果端默认选路与钥匙串重复读取卡顿，作品列表与缩略图加载速度大幅提升。\n· 🎨 轻量版「图片加工」支持设置页一键激活预览，不用重新安装 App 即可实时调整与分享。\n· ✨ 优化作品卡片标题两行展示与云端 Emoji 发布说明排版，名称清晰、三端更新说明一眼看懂。\n\n📦 版本 0.9.12（构建 280）",
           "downloadURL": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.12/album-iOS-v0.9.12-altstore.ipa",
           "size": 26651383,
-          "sha256": "86de91217b86ccbc466f96bd43f71a034c8f37d0cbcb77004a29090f6f496378"
+          "sha256": "9b691537049da538f4fe86f82ff209492886fa6e2c9030fec5ad273413fe780b"
         },
         {
           "version": "0.9.9",
