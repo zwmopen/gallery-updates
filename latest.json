@@ -1,28 +1,32 @@
 {
-  "sha256": "6d5099f966a43b0e2341f97929da07c4d0b3bddd942bf9368a3e14237074e06e",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.9/album-Android-v0.9.9.apk",
+  "sha256": "89206008f0e9f78f53a41d1ce21ffa00d21fed31dcca5a7255b9b1249a2e9bed",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.12/album-Android-v0.9.12.apk",
   "ios": {
-    "version_name": "0.9.9",
-    "build": 277,
-    "sha256": "0a74500ef571bb991b301e0607ed5a05718683cf51c0cce6d6939b56b8fc0ca4",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.9/album-iOS-v0.9.9-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.9.9-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.9"
+    "version_name": "0.9.12",
+    "build": 280,
+    "sha256": "86de91217b86ccbc466f96bd43f71a034c8f37d0cbcb77004a29090f6f496378",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.12/album-iOS-v0.9.12-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.12-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.12"
   },
-  "version_code": 277,
-  "tag_name": "v0.9.9",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.9",
-  "version_name": "0.9.9",
-  "versionCode": 277,
-  "versionName": "0.9.9",
-  "notes": "· 新增连接方式设置，可清晰查看和切换局域网直连、远程直连与云端中转状态。\n· 新增云端存储与传输用量明细，云端中转默认关闭，避免超出免费额度产生额外费用。\n· 优化作品卡片底部按钮排版与页面流畅度，浏览大图与操作更顺手。\n· 提升局域网与跨网络拉取电脑相册的稳定性，减少等待和断连重试。",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.9/album-Android-v0.9.9.apk",
+  "version_code": 280,
+  "tag_name": "v0.9.12",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.12",
+  "version_name": "0.9.12",
+  "versionCode": 280,
+  "versionName": "0.9.12",
+  "notes": "· 🏠 在家连 Wi-Fi 看图传图全程局域网直连，云端请求自动休眠归零，不再白耗 Cloudflare 免费额度。\n· 🚀 修复苹果端默认选路与钥匙串重复读取卡顿，作品列表与缩略图加载速度大幅提升。\n· 🎨 轻量版「图片加工」支持设置页一键激活预览，不用重新安装 App 即可实时调整与分享。\n· ✨ 优化作品卡片标题两行展示与云端 Emoji 发布说明排版，名称清晰、三端更新说明一眼看懂。",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.12/album-Android-v0.9.12.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "7a29b8154a4121e220c8fd303c19904dc71e3745376a2a230e0f9c897199f221",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.9/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "0952768b5e5d87101660b4b6048737ac909c62d437e009572b6013cde9320f3b",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.12/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.9"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.12"
   },
-  "source_commit": "ad953bf9051fdf23ab57ec96126b18072cc68477"
+  "source_commit": "0ed337f5faff7a3bec916659506db55613cbe268",
+  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.12/album-Android-v0.9.12.apk",
+  "apk_lite_sha256": "89206008f0e9f78f53a41d1ce21ffa00d21fed31dcca5a7255b9b1249a2e9bed",
+  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.12/album-Android-v0.9.12-full.apk",
+  "apk_full_sha256": "a1291df00943e661b1363cff3b6ffb37b72072f7d4d64dfe345b7817bdf5f1e2"
 }
