@@ -1,32 +1,32 @@
 {
-  "sha256": "4a0abbf035b7c3d615b111e0975e80838b90f7bcc271117947eaa755008540f1",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-Android-v0.9.14.apk",
+  "sha256": "24c359b1d314164fa5e6717d21646acd15bef49234e76f0131178b6043b196d5",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-Android-v0.9.15.apk",
   "ios": {
-    "version_name": "0.9.14",
-    "build": 282,
-    "sha256": "ae03421d9b6170d8333f9d9a74441b8450f4dc83a427f2aaff78c08f4bbd6f73",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-iOS-v0.9.14-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.9.14-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.14"
+    "version_name": "0.9.15",
+    "build": 283,
+    "sha256": "f508812f08c0d1bddd5af1532c002f32c138804ec2f75fb692880f0b4c16054d",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-iOS-v0.9.15-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.15-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.15"
   },
-  "version_code": 282,
-  "tag_name": "v0.9.14",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.14",
-  "version_name": "0.9.14",
-  "versionCode": 282,
-  "versionName": "0.9.14",
-  "notes": "· ✨ 彻底消除在线作品列表上下滑动时的频闪与抖动：固定顶部筛选栏避免逐帧重排，关闭列表容器闪烁过渡动画并平滑回弹手势。\n· 🔒 统一数据线与局域网的电脑相册读写权限校验：未授权或被禁止设备无法再读取电脑图片；历史已授权老设备升级后自动无缝继承原权限。\n· 🎨 升级「AI 改图」9 项精细预设（大幅强化「去AI味」，新增「去杂物路人」「自然光线」），自动匹配横竖方画幅，保留手写补充词，并准确提示权限或网络…",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-Android-v0.9.14.apk",
+  "version_code": 283,
+  "tag_name": "v0.9.15",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.15",
+  "version_name": "0.9.15",
+  "versionCode": 283,
+  "versionName": "0.9.15",
+  "notes": "· 🔒 修复未批准或被禁用手机在读取电脑相册返回 HTTP 403 时，顶部误显示「电脑离线」且继续尝试远端目录的问题，现在清晰提示「设备未授权 · 查看…\n· 💡 修复手机端局域网异常参数顺序，使「只读权限 / 待批准 / 网络未连通」三种错误准确分流展示，点击「AI 改图」不再把权限拦截误报成未连局域网。",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-Android-v0.9.15.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "93a3f9e9f72d3bcab73c79390f13ea346c6d6c679a23bac063bd04faf13fe3d4",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "e6c1f84405f4eb8c364300c69b052f5aa76f35c20e2024979a26d5ed241aa268",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.14"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.15"
   },
-  "source_commit": "1d98be4ae311c82a7f2ffef30e91f708fbdbd422",
-  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-Android-v0.9.14.apk",
-  "apk_lite_sha256": "4a0abbf035b7c3d615b111e0975e80838b90f7bcc271117947eaa755008540f1",
-  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-Android-v0.9.14-full.apk",
-  "apk_full_sha256": "300257f9b2f5d131e1550bd5f0622a20d1e6603c4a6402a2ce7e203b31b82e26"
+  "source_commit": "adb092fecc0636cb141a6dc16fac02524bddd775",
+  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-Android-v0.9.15.apk",
+  "apk_lite_sha256": "24c359b1d314164fa5e6717d21646acd15bef49234e76f0131178b6043b196d5",
+  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-Android-v0.9.15-full.apk",
+  "apk_full_sha256": "b096781ca272d50ed8617314b0d8a66acc67ba96b97825d1e987fb6bf9be6efa"
 }
