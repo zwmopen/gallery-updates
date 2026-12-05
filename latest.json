@@ -1,32 +1,32 @@
 {
-  "sha256": "ab3b5c34a58808528b0c235362a2a93da9b725604d58e8d1eee2da564def8cc9",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-Android-v0.9.13.apk",
+  "sha256": "4a0abbf035b7c3d615b111e0975e80838b90f7bcc271117947eaa755008540f1",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-Android-v0.9.14.apk",
   "ios": {
-    "version_name": "0.9.13",
-    "build": 281,
-    "sha256": "3185a77711f3cf35bfeabd99e6d8826a52b45b8b4b2fbe38c40e934abf7936cc",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-iOS-v0.9.13-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.9.13-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.13"
+    "version_name": "0.9.14",
+    "build": 282,
+    "sha256": "ae03421d9b6170d8333f9d9a74441b8450f4dc83a427f2aaff78c08f4bbd6f73",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-iOS-v0.9.14-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.14-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.14"
   },
-  "version_code": 281,
-  "tag_name": "v0.9.13",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.13",
-  "version_name": "0.9.13",
-  "versionCode": 281,
-  "versionName": "0.9.13",
-  "notes": "· ✨ 修复点击「AI 改图」时预览图模糊与重影问题，现在自动加载高清原图并缩小居中停留在面板上方，圆角更干净。\n· 👆 修复对比视图底部「上一页 / 下一页」贴近手势条导致点不灵的问题，放大点击热区并预留底部安全边距。\n· 💡 优化 AI 改图提交失败时的文字提示，设备重装待批准或电脑号池异常时一眼看懂具体原因。\n· ⚡ 优化电脑相册后台服务启动优先级，彻底消除高负载下扫描卡顿与重启。",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-Android-v0.9.13.apk",
+  "version_code": 282,
+  "tag_name": "v0.9.14",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.14",
+  "version_name": "0.9.14",
+  "versionCode": 282,
+  "versionName": "0.9.14",
+  "notes": "· ✨ 彻底消除在线作品列表上下滑动时的频闪与抖动：固定顶部筛选栏避免逐帧重排，关闭列表容器闪烁过渡动画并平滑回弹手势。\n· 🔒 统一数据线与局域网的电脑相册读写权限校验：未授权或被禁止设备无法再读取电脑图片；历史已授权老设备升级后自动无缝继承原权限。\n· 🎨 升级「AI 改图」9 项精细预设（大幅强化「去AI味」，新增「去杂物路人」「自然光线」），自动匹配横竖方画幅，保留手写补充词，并准确提示权限或网络…",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-Android-v0.9.14.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "052fdab28757c963fe57fae1bb04ec4e9bc12c4fce33227316382316b351f928",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "93a3f9e9f72d3bcab73c79390f13ea346c6d6c679a23bac063bd04faf13fe3d4",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.13"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.14"
   },
-  "source_commit": "8adc515354c6d937e5f74007b64a26ccc83e1d2e",
-  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-Android-v0.9.13.apk",
-  "apk_lite_sha256": "ab3b5c34a58808528b0c235362a2a93da9b725604d58e8d1eee2da564def8cc9",
-  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-Android-v0.9.13-full.apk",
-  "apk_full_sha256": "84956f10c59abdddabd3bfa378435f30e60b48ac32c91513727df3148780a470"
+  "source_commit": "1d98be4ae311c82a7f2ffef30e91f708fbdbd422",
+  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-Android-v0.9.14.apk",
+  "apk_lite_sha256": "4a0abbf035b7c3d615b111e0975e80838b90f7bcc271117947eaa755008540f1",
+  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-Android-v0.9.14-full.apk",
+  "apk_full_sha256": "300257f9b2f5d131e1550bd5f0622a20d1e6603c4a6402a2ce7e203b31b82e26"
 }
