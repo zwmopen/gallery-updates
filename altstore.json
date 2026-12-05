@@ -23,6 +23,15 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "0.9.17",
+          "buildVersion": "285",
+          "date": "2026-12-05T10:46:55Z",
+          "localizedDescription": "✨ 本次更新亮点：\n✨ 本次更新优化了双端体验与稳定性，装完如果有哪里不顺手，直接告诉我。\n\n📦 版本 0.9.17（构建 285）",
+          "downloadURL": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.17/album-iOS-v0.9.17-altstore.ipa",
+          "size": 26682042,
+          "sha256": "3e25a3580b3685e4ae054127421993ac8dacda455211dddcd1a8bf47ec16ac74"
+        },
+        {
           "version": "0.9.16",
           "buildVersion": "284",
           "date": "2026-12-05T09:56:00Z",
