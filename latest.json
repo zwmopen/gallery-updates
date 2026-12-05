@@ -1,32 +1,32 @@
 {
-  "sha256": "24c359b1d314164fa5e6717d21646acd15bef49234e76f0131178b6043b196d5",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-Android-v0.9.15.apk",
+  "sha256": "b04025020f03201292c9c891270f91e838cacb24bcf2f1a9d082ac0b5f158542",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-Android-v0.9.16.apk",
   "ios": {
-    "version_name": "0.9.15",
-    "build": 283,
-    "sha256": "f508812f08c0d1bddd5af1532c002f32c138804ec2f75fb692880f0b4c16054d",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-iOS-v0.9.15-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.9.15-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.15"
+    "version_name": "0.9.16",
+    "build": 284,
+    "sha256": "098bdcf681879121b62b23072723efb6b0f828ca9c6061070cd88ba0a7d8197b",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-iOS-v0.9.16-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.16-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.16"
   },
-  "version_code": 283,
-  "tag_name": "v0.9.15",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.15",
-  "version_name": "0.9.15",
-  "versionCode": 283,
-  "versionName": "0.9.15",
-  "notes": "· 🔒 修复未批准或被禁用手机在读取电脑相册返回 HTTP 403 时，顶部误显示「电脑离线」且继续尝试远端目录的问题，现在清晰提示「设备未授权 · 查看…\n· 💡 修复手机端局域网异常参数顺序，使「只读权限 / 待批准 / 网络未连通」三种错误准确分流展示，点击「AI 改图」不再把权限拦截误报成未连局域网。",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-Android-v0.9.15.apk",
+  "version_code": 284,
+  "tag_name": "v0.9.16",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.16",
+  "version_name": "0.9.16",
+  "versionCode": 284,
+  "versionName": "0.9.16",
+  "notes": "· ☀️ 彻底修复浅色模式适配与 MIUI 强制暗色反色：安卓手动选「浅色模式」时禁用系统 Force Dark，顶部返回箭头、设置页「分享时自动转实况」…\n· 🌙 深色模式与玻璃风格全面校准：修复双端卡片已用柔绿底色/描边、状态栏浅色内容样式、对比预览与详情页文字对比度、弹窗输入框文本可读性，以及苹果切换深浅…\n· 🏷️ 修复作品季节标签筛选显示为 0 的问题：电脑端归一化中英文季节标签并补齐标签投影，双端筛选面板现在能准确显示「冬季 / 秋季 / 夏季 / 春季…\n· 🧭 补全交互细节与防卡死保护：为传输助手补上左上角返回按钮；本机相册补齐排序/筛选组合持久化；多选分享后自动退出多选；AI 改图详情替换后同步刷新原图…",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-Android-v0.9.16.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "e6c1f84405f4eb8c364300c69b052f5aa76f35c20e2024979a26d5ed241aa268",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "9668348b890bd76d12921953a50a2db92478f57f0828ad72aef2876e3ead6f20",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.15"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.16"
   },
-  "source_commit": "adb092fecc0636cb141a6dc16fac02524bddd775",
-  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-Android-v0.9.15.apk",
-  "apk_lite_sha256": "24c359b1d314164fa5e6717d21646acd15bef49234e76f0131178b6043b196d5",
-  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.15/album-Android-v0.9.15-full.apk",
-  "apk_full_sha256": "b096781ca272d50ed8617314b0d8a66acc67ba96b97825d1e987fb6bf9be6efa"
+  "source_commit": "d079dcb1fa80f482f10fb19fc18279b006ff162e",
+  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-Android-v0.9.16.apk",
+  "apk_lite_sha256": "b04025020f03201292c9c891270f91e838cacb24bcf2f1a9d082ac0b5f158542",
+  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-Android-v0.9.16-full.apk",
+  "apk_full_sha256": "eab4fbd0be12391bf7561dc47702874ceb5093dd6e48d1648f848e447c86502f"
 }
