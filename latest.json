@@ -4,7 +4,7 @@
   "ios": {
     "version_name": "0.9.13",
     "build": 281,
-    "sha256": "f6217a361c006c1e4e2fd52318408a2399a6520306909f54aa9aaf35f4526f8c",
+    "sha256": "3185a77711f3cf35bfeabd99e6d8826a52b45b8b4b2fbe38c40e934abf7936cc",
     "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-iOS-v0.9.13-altstore.ipa",
     "ipa_file_name": "album-iOS-v0.9.13-altstore.ipa",
     "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.13"
@@ -19,14 +19,14 @@
   "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-Android-v0.9.13.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "9ba978734c4c24f8660d7a18eceea41d9393dcd585aa18da1fdd53e74485fc12",
+    "sha256": "052fdab28757c963fe57fae1bb04ec4e9bc12c4fce33227316382316b351f928",
     "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
     "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.13"
   },
-  "source_commit": "bfda38558ec037486494b86afed6d4dcab6fe7d9",
+  "source_commit": "8adc515354c6d937e5f74007b64a26ccc83e1d2e",
   "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-Android-v0.9.13.apk",
   "apk_lite_sha256": "ab3b5c34a58808528b0c235362a2a93da9b725604d58e8d1eee2da564def8cc9",
   "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-Android-v0.9.13-full.apk",
-  "apk_full_sha256": "b5d2b8fab137c3fc557719b61c357c15ca692e4bc11f64c5e4f039417c780584"
+  "apk_full_sha256": "84956f10c59abdddabd3bfa378435f30e60b48ac32c91513727df3148780a470"
 }
