@@ -23,6 +23,15 @@
       "category": "photo-video",
       "versions": [
         {
+          "version": "0.9.14",
+          "buildVersion": "282",
+          "date": "2026-12-05T07:50:26Z",
+          "localizedDescription": "✨ 本次更新亮点：\n· ✨ 彻底消除在线作品列表上下滑动时的频闪与抖动：固定顶部筛选栏避免逐帧重排，关闭列表容器闪烁过渡动画并平滑回弹手势。\n· 🔒 统一数据线与局域网的电脑相册读写权限校验：未授权或被禁止设备无法再读取电脑图片；历史已授权老设备升级后自动无缝继承原权限。\n· 🎨 升级「AI 改图」9 项精细预设（大幅强化「去AI味」，新增「去杂物路人」「自然光线」），自动匹配横竖方画幅，保留手写补充词，并准确提示权限或网络…\n\n📦 版本 0.9.14（构建 282）",
+          "downloadURL": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.14/album-iOS-v0.9.14-altstore.ipa",
+          "size": 26652024,
+          "sha256": "ae03421d9b6170d8333f9d9a74441b8450f4dc83a427f2aaff78c08f4bbd6f73"
+        },
+        {
           "version": "0.9.13",
           "buildVersion": "281",
           "date": "2026-12-05T02:28:43Z",
