@@ -25,11 +25,11 @@
         {
           "version": "0.9.13",
           "buildVersion": "281",
-          "date": "2026-12-04T17:43:36Z",
+          "date": "2026-12-05T02:28:43Z",
           "localizedDescription": "✨ 本次更新亮点：\n· ✨ 修复点击「AI 改图」时预览图模糊与重影问题，现在自动加载高清原图并缩小居中停留在面板上方，圆角更干净。\n· 👆 修复对比视图底部「上一页 / 下一页」贴近手势条导致点不灵的问题，放大点击热区并预留底部安全边距。\n· 💡 优化 AI 改图提交失败时的文字提示，设备重装待批准或电脑号池异常时一眼看懂具体原因。\n· ⚡ 优化电脑相册后台服务启动优先级，彻底消除高负载下扫描卡顿与重启。\n\n📦 版本 0.9.13（构建 281）",
           "downloadURL": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.13/album-iOS-v0.9.13-altstore.ipa",
-          "size": 26652025,
-          "sha256": "f6217a361c006c1e4e2fd52318408a2399a6520306909f54aa9aaf35f4526f8c"
+          "size": 26652024,
+          "sha256": "3185a77711f3cf35bfeabd99e6d8826a52b45b8b4b2fbe38c40e934abf7936cc"
         },
         {
           "version": "0.9.12",
