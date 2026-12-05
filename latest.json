@@ -1,32 +1,32 @@
 {
-  "sha256": "b04025020f03201292c9c891270f91e838cacb24bcf2f1a9d082ac0b5f158542",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-Android-v0.9.16.apk",
+  "sha256": "024b75b92fea7d3665925275acfd0110117df58054ef0c2a45703c0afe18a8e8",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.17/album-Android-v0.9.17.apk",
   "ios": {
-    "version_name": "0.9.16",
-    "build": 284,
-    "sha256": "098bdcf681879121b62b23072723efb6b0f828ca9c6061070cd88ba0a7d8197b",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-iOS-v0.9.16-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.9.16-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.16"
+    "version_name": "0.9.17",
+    "build": 285,
+    "sha256": "3e25a3580b3685e4ae054127421993ac8dacda455211dddcd1a8bf47ec16ac74",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.17/album-iOS-v0.9.17-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.17-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.17"
   },
-  "version_code": 284,
-  "tag_name": "v0.9.16",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.16",
-  "version_name": "0.9.16",
-  "versionCode": 284,
-  "versionName": "0.9.16",
-  "notes": "· ☀️ 彻底修复浅色模式适配与 MIUI 强制暗色反色：安卓手动选「浅色模式」时禁用系统 Force Dark，顶部返回箭头、设置页「分享时自动转实况」…\n· 🌙 深色模式与玻璃风格全面校准：修复双端卡片已用柔绿底色/描边、状态栏浅色内容样式、对比预览与详情页文字对比度、弹窗输入框文本可读性，以及苹果切换深浅…\n· 🏷️ 修复作品季节标签筛选显示为 0 的问题：电脑端归一化中英文季节标签并补齐标签投影，双端筛选面板现在能准确显示「冬季 / 秋季 / 夏季 / 春季…\n· 🧭 补全交互细节与防卡死保护：为传输助手补上左上角返回按钮；本机相册补齐排序/筛选组合持久化；多选分享后自动退出多选；AI 改图详情替换后同步刷新原图…",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-Android-v0.9.16.apk",
+  "version_code": 285,
+  "tag_name": "v0.9.17",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.17",
+  "version_name": "0.9.17",
+  "versionCode": 285,
+  "versionName": "0.9.17",
+  "notes": "✨ 本次更新优化了双端体验与稳定性，装完如果有哪里不顺手，直接告诉我。",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.17/album-Android-v0.9.17.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "9668348b890bd76d12921953a50a2db92478f57f0828ad72aef2876e3ead6f20",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "06697644962c9fda59b198526e40f72bea97090a9cee4099aafb331b60efe801",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.17/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.16"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.17"
   },
-  "source_commit": "d079dcb1fa80f482f10fb19fc18279b006ff162e",
-  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-Android-v0.9.16.apk",
-  "apk_lite_sha256": "b04025020f03201292c9c891270f91e838cacb24bcf2f1a9d082ac0b5f158542",
-  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.16/album-Android-v0.9.16-full.apk",
-  "apk_full_sha256": "eab4fbd0be12391bf7561dc47702874ceb5093dd6e48d1648f848e447c86502f"
+  "source_commit": "00f24231a137ab5801066c91e822a3eaae682188",
+  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.17/album-Android-v0.9.17.apk",
+  "apk_lite_sha256": "024b75b92fea7d3665925275acfd0110117df58054ef0c2a45703c0afe18a8e8",
+  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.17/album-Android-v0.9.17-full.apk",
+  "apk_full_sha256": "0d445ddfd79694c8afcd615e03af5c4dbc71bd811b560531869f2052e116ffa1"
 }
