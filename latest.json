@@ -1,32 +1,32 @@
 {
-  "sha256": "7f53819c116a80e07d8027cf284915cd9524dc2b53bdb1627882b60e480219f2",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-Android-v0.9.19.apk",
+  "sha256": "391fed6881fdcbabc1217a58d1e7206e8e547d3460412ec342678b5616ea888d",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.20/album-Android-v0.9.20.apk",
   "ios": {
-    "version_name": "0.9.19",
-    "build": 287,
-    "sha256": "a7e94e6bf511788d02446d6f57ec65d799bbf750456898017c090d285c9dbdb7",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-iOS-v0.9.19-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.9.19-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.19"
+    "version_name": "0.9.20",
+    "build": 288,
+    "sha256": "d467a6aa346aaa68126dcff94e6226117cc125071079b5c664a1cc0b74ee4af3",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.20/album-iOS-v0.9.20-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.20-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.20"
   },
-  "version_code": 287,
-  "tag_name": "v0.9.19",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.19",
-  "version_name": "0.9.19",
-  "versionCode": 287,
-  "versionName": "0.9.19",
+  "version_code": 288,
+  "tag_name": "v0.9.20",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.20",
+  "version_name": "0.9.20",
+  "versionCode": 288,
+  "versionName": "0.9.20",
   "notes": "✨ 本次更新优化了双端体验与稳定性，装完如果有哪里不顺手，直接告诉我。",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-Android-v0.9.19.apk",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.20/album-Android-v0.9.20.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "55008caa625879d0e4a898a705cc1b7b761976d5c7355c12bf55eac5acc785da",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "2141facc83ce19cb36e1d7b9440db9666573fbbe6eef293829e3ef3c1ea631e4",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.20/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.19"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.20"
   },
-  "source_commit": "76f8c89dc16bbeaafb76c491c2beaa3adc90c7a4",
-  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-Android-v0.9.19.apk",
-  "apk_lite_sha256": "7f53819c116a80e07d8027cf284915cd9524dc2b53bdb1627882b60e480219f2",
-  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-Android-v0.9.19-full.apk",
-  "apk_full_sha256": "2ea88969327db557623f43f147c6f607e0ce9e06ca8a93ab856bb36edc7f5abc"
+  "source_commit": "84475367d34396d3992e53920f068f9ce046eefa",
+  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.20/album-Android-v0.9.20.apk",
+  "apk_lite_sha256": "391fed6881fdcbabc1217a58d1e7206e8e547d3460412ec342678b5616ea888d",
+  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.20/album-Android-v0.9.20-full.apk",
+  "apk_full_sha256": "01d0ce1057d5e526f4109ab509b65ba795750cb53b553700a8d92798e7728cde"
 }
