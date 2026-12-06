@@ -1,32 +1,32 @@
 {
-  "sha256": "6c6a736360a618cf1fed43fdb49b2c0e03224b8b028d9b9af89693d34668cb8e",
-  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.18/album-Android-v0.9.18.apk",
+  "sha256": "7f53819c116a80e07d8027cf284915cd9524dc2b53bdb1627882b60e480219f2",
+  "apk_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-Android-v0.9.19.apk",
   "ios": {
-    "version_name": "0.9.18",
-    "build": 286,
-    "sha256": "fa31ee0cb58f00ae7f94f356bc1561774b67f07efbafce8e48f5518fb0e8256d",
-    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.18/album-iOS-v0.9.18-altstore.ipa",
-    "ipa_file_name": "album-iOS-v0.9.18-altstore.ipa",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.18"
+    "version_name": "0.9.19",
+    "build": 287,
+    "sha256": "a7e94e6bf511788d02446d6f57ec65d799bbf750456898017c090d285c9dbdb7",
+    "ipa_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-iOS-v0.9.19-altstore.ipa",
+    "ipa_file_name": "album-iOS-v0.9.19-altstore.ipa",
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.19"
   },
-  "version_code": 286,
-  "tag_name": "v0.9.18",
-  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.18",
-  "version_name": "0.9.18",
-  "versionCode": 286,
-  "versionName": "0.9.18",
-  "notes": "· 🔒 多电脑防串台绑定与自定义电脑名称：手机连接电脑后自动锁定目标主机，未授权设备保持空白不泄露内容；电脑端可随时修改本机名称，轻松区分多台工作电脑。\n· 🔄 左上角长按切换电脑：长按标题栏或点击离线卡片上的切换按钮，即可查看并切换多台局域网电脑，支持一键刷新与重新自动发现，无需手动输入地址。\n· 💬 电脑端右下角弹窗一键审批：未授权手机点击申请权限后，电脑右下角会立即弹出交互通知，支持直接点击允许、拒绝或跳转到设备权限管理页。\n· 📡 局域网自动发现增强：自动过滤虚拟网卡干扰并清理旧连接缓存，同一无线网下打开应用即可自动搜到并连回目标电脑。",
-  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.18/album-Android-v0.9.18.apk",
+  "version_code": 287,
+  "tag_name": "v0.9.19",
+  "html_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.19",
+  "version_name": "0.9.19",
+  "versionCode": 287,
+  "versionName": "0.9.19",
+  "notes": "✨ 本次更新优化了双端体验与稳定性，装完如果有哪里不顺手，直接告诉我。",
+  "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-Android-v0.9.19.apk",
   "windows": {
     "version": "4.3.35",
-    "sha256": "cb012aa2289e5e3841b17c1e30f148b60789ee30873ea348c744bf50521d6ac7",
-    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.18/DeviceShareHub-Windows-V4.3.35.exe",
+    "sha256": "55008caa625879d0e4a898a705cc1b7b761976d5c7355c12bf55eac5acc785da",
+    "url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/DeviceShareHub-Windows-V4.3.35.exe",
     "file_name": "DeviceShareHub-Windows-V4.3.35.exe",
-    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.18"
+    "release_url": "https://github.com/zwmopen/gallery-updates/releases/tag/v0.9.19"
   },
-  "source_commit": "deb5cd2a73c8dea8c26dbf60607ea95c06d17db0",
-  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.18/album-Android-v0.9.18.apk",
-  "apk_lite_sha256": "6c6a736360a618cf1fed43fdb49b2c0e03224b8b028d9b9af89693d34668cb8e",
-  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.18/album-Android-v0.9.18-full.apk",
-  "apk_full_sha256": "1b86ba6bc9d4f1cca356e967776f07d8d78e53fb2eb46cf19878e732947e0702"
+  "source_commit": "76f8c89dc16bbeaafb76c491c2beaa3adc90c7a4",
+  "apk_lite_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-Android-v0.9.19.apk",
+  "apk_lite_sha256": "7f53819c116a80e07d8027cf284915cd9524dc2b53bdb1627882b60e480219f2",
+  "apk_full_url": "https://github.com/zwmopen/gallery-updates/releases/download/v0.9.19/album-Android-v0.9.19-full.apk",
+  "apk_full_sha256": "2ea88969327db557623f43f147c6f607e0ce9e06ca8a93ab856bb36edc7f5abc"
 }
